@@ -157,11 +157,11 @@
       "stephanie",
       "edwin"
     ],
-    "lat": 41.9213,
-    "lng": -87.6642,
+    "lat": 41.92192,
+    "lng": -87.66439,
     "url": "https://pequodspizza.com/",
     "summary": "the local deep dish, with a famously caramelized crust.",
-    "description": "Pequod’s is the local Chicago spot to get deep dish pizza. They have a caramelized crust, which truly sets them apart. The pizzas take an hour to cook, so consider taking an aerial class at AIR next door while you wait."
+    "description": "Pequod’s is a Chicago-local favorite for deep dish pizza. Their recipe has a caramelized crust, which truly sets them apart from other deep dish. We recommend ordering extra cheese, in addition to any other toppings you like. The pizzas take an hour to cook, so consider taking an aerial class at AIR next door while you wait."
   },
   {
     "name": "Green Street Smoked Meats",
@@ -839,9 +839,9 @@
     "description": "A beautiful public park located in downtown Chicago! Grant Park is a lovely area to walk around and take in gorgeous sights like Buckingham Fountain. It’s conveniently next to the lake, so you can visit both at once."
   },
   {
-    "name": "Chinatown",
+    "name": "Chinatown Square",
     "category": "Activities",
-    "type": "Neighborhood",
+    "type": "Plaza",
     "neighborhood": "Chinatown",
     "budget": "Free (bring spending money)",
     "cuisine": [],
@@ -850,7 +850,7 @@
     "lng": -87.6328,
     "url": "https://www.choosechicago.com/neighborhoods/chinatown/",
     "summary": "markets, Michelin-reviewed dim sum at MingHin, and boba.",
-    "description": "Chinatown is a beautiful neighborhood in the southwest portion of Chicago. This neighborhood is home to a market, several Chinese restaurants (such as the Michelin-reviewed dim sum restaurant MingHin), and a few boba vendors."
+    "description": "Chinatown Square is an outdoor plaza in the heart of Chicago’s Chinatown neighborhood, on the Near South Side. This area has beautiful architecture and has 12 Chinese zodiac statues. The square and the surrounding neighborhood are home to a market, several Chinese restaurants (such as the Michelin-reviewed dim sum restaurant MingHin), and a few boba vendors."
   },
   {
     "name": "Navy Pier",
@@ -972,20 +972,6 @@
     "description": "Chicago has a fascinating architectural history, and the Chicago Architecture Center is here to tell you all about it. The cruise is about 1.5 hours and goes up and down the downtown portion of the Chicago River. There are several river tours, but make sure to take the Chicago Architecture Center’s tour, as they do an incredible job. An additional $5 gets you admission to the Chicago Architecture Center."
   },
   {
-    "name": "Alchemy Arts",
-    "category": "Activities",
-    "type": "Occult shop",
-    "neighborhood": "Edgewater",
-    "budget": "Varies",
-    "cuisine": [],
-    "picks": [],
-    "lat": 41.9957,
-    "lng": -87.6598,
-    "url": "https://www.instagram.com/alchemyartsoccult/",
-    "summary": "a metaphysical bookstore guarded by Marie, a black cat.",
-    "description": "Alchemy Arts is a metaphysical occult store in the Edgewater neighborhood of Chicago. This store sells books and accoutrements for various alternative faiths. This store stocks tarot cards, ritual candles, crystals, and more. The store is guarded by Marie, a black cat."
-  },
-  {
     "name": "The Last Chapter",
     "category": "Activities",
     "type": "Bookstore",
@@ -1014,6 +1000,48 @@
     "url": "https://www.sideshowgallerychicago.com/",
     "summary": "skulls, spells, and other eccentricities.",
     "description": "An oddities store selling skulls, spells, erotica, and more eccentricities. They also offer spellcasting classes."
+  },
+  {
+    "name": "Graveface",
+    "category": "Activities",
+    "type": "Oddities shop",
+    "neighborhood": "Bucktown",
+    "budget": "Varies",
+    "cuisine": [],
+    "picks": [],
+    "lat": 41.91473,
+    "lng": -87.68378,
+    "url": "https://graveface.com/",
+    "summary": "an occult, horror, and oddities store with an occult museum in the back.",
+    "description": "Graveface is a combined occult, horror, and oddities store in Bucktown. It is also the headquarters for Terror Vision, a small production company that restores nearly lost horror movies. Don’t miss the museum of occult items in the back."
+  },
+  {
+    "name": "The Insect Asylum",
+    "category": "Activities",
+    "type": "Museum",
+    "neighborhood": "Avondale",
+    "budget": "Varies",
+    "cuisine": [],
+    "picks": [],
+    "lat": 41.93345,
+    "lng": -87.71484,
+    "url": "https://www.theinsectasylum.com/",
+    "summary": "a zoology museum of butterflies and bugs, with insect-pinning classes.",
+    "description": "The Insect Asylum is a zoology museum primarily featuring butterflies, bugs, and other small critters. They offer classes, like insect pinning, and have a small gift shop."
+  },
+  {
+    "name": "Nakama Toys",
+    "category": "Activities",
+    "type": "Toy shop",
+    "neighborhood": "Avondale",
+    "budget": "Varies",
+    "cuisine": [],
+    "picks": [],
+    "lat": 41.93738,
+    "lng": -87.72086,
+    "url": "https://www.nakamatoys.com/",
+    "summary": "a huge anime merch and Gundam shop, Hatsune Miku included.",
+    "description": "Nakama Toys is a large shop specializing in anime merchandise and Gundam toys. It has a massive selection, including our favorite, Hatsune Miku."
   },
   {
     "name": "AIR Aerial Fitness",
@@ -1521,58 +1549,151 @@
     "description": "The Starbucks Roastery is one of the largest Starbucks in the world. This multi-level Michigan Ave Reserve location serves everything from regular coffee to espresso martinis to baked goods. It frequently has a line out the door."
   },
   {
-    "name": "Wicker Park Shopping",
-    "category": "Activities",
-    "type": "Shopping district",
+    "name": "HeyTea",
+    "category": "Food",
+    "type": "Tea, Boba",
+    "neighborhood": "Chinatown",
+    "budget": "$",
+    "cuisine": [
+      "Tea"
+    ],
+    "meal": [
+      "Quick bite"
+    ],
+    "picks": [
+      "stephanie"
+    ],
+    "lat": 41.85187,
+    "lng": -87.63227,
+    "url": "https://www.heytea.com/",
+    "summary": "modern boba store.",
+    "description": "HeyTea is a chain of tea stores originating in China specializing in modern boba teas in the heart of Chinatown."
+  },
+  {
+    "name": "Nightcap",
+    "category": "Bars",
+    "type": "Speakeasy",
     "neighborhood": "Wicker Park",
-    "budget": "Varies",
-    "lat": 41.9074,
-    "lng": -87.6726,
-    "summary": "boutiques, thrift, and vintage at much better prices than downtown.",
-    "description": "Northwest of downtown, there’s an up-and-coming/hipster district that includes a lot of good food and shopping at much better prices than downtown. These are largely boutique stores and thrift shops. I’d advise taking the Blue Line out, exiting at the Division stop, and heading NW on Milwaukee or W on Division. Highlights: Ragstock (thrift store with lots of flannel); Belmont Army (surplus shop with some actually interesting surplus); Mildblend Supply (high-end denim); Geology Rocks! And Minerals (a good place to look at and buy rocks); Secret Agent Supply; Myopic Books; store B vintage (vintage boutique)."
+    "budget": "$$$",
+    "cuisine": [
+      "Bar Bites"
+    ],
+    "meal": [
+      "Drinks"
+    ],
+    "picks": [
+      "stephanie",
+      "edwin"
+    ],
+    "lat": 41.91341,
+    "lng": -87.67725,
+    "url": "https://www.nightcapspeakeasy.com/",
+    "summary": "an upscale speakeasy in Wicker Park",
+    "description": "A high-end cocktail lounge hidden in an alleyway in Wicker Park. This bar features expertly crafted cocktails and small bar bites in a dark, moody atmosphere."
   },
   {
-    "name": "Magnificent Mile",
-    "category": "Activities",
-    "type": "Shopping district",
-    "neighborhood": "Streeterville",
-    "budget": "Varies",
-    "lat": 41.8905,
-    "lng": -87.6244,
-    "summary": "Chicago’s premier shopping street, from flagships to the Tribune Tower.",
-    "description": "This is the premier shopping district of Chicago. Highlights: Tribune Tower, where stones from famous places like the Colosseum and the Berlin Wall are embedded in the former home of the Chicago Tribune (sounds weird, but it’s a fun way to spend 20 minutes); the Wrigley Building, with a beautiful walkway, a Ghirardelli store, and a Lou Malnati’s; Water Tower Place, a large mall with iconic stores like the American Girl store; the Chicago Water Tower, one of the few buildings that survived the Great Chicago Fire; luxury flagships (Saks Fifth Avenue, Tiffany & Co., Cartier); luxury consignment (The RealReal); and traditional flagships (Apple, Under Armour, Nike, Sephora, etc.)."
+    "name": "Bordel",
+    "category": "Bars",
+    "type": "Speakeasy",
+    "neighborhood": "Wicker Park",
+    "budget": "$$",
+    "cuisine": [
+      "Cocktails"
+    ],
+    "meal": [
+      "Drinks"
+    ],
+    "picks": [],
+    "lat": 41.90309,
+    "lng": -87.67083,
+    "url": "https://www.bordelchicago.com/",
+    "summary": "a cocktail bar and speakeasy with weekend cabaret and burlesque shows, plus DJ sets.",
+    "description": "Bordel is a cocktail bar and speakeasy in Wicker Park. Every Thursday through Saturday, Bordel features cabaret and burlesque performances at 8pm and 10pm, and resident DJs spin from 7pm to 2am those same nights."
   },
   {
-    "name": "State Street",
-    "category": "Activities",
-    "type": "Shopping district",
-    "neighborhood": "The Loop",
-    "budget": "Varies",
-    "lat": 41.8833,
-    "lng": -87.6278,
-    "summary": "the lower-key Mag Mile 2, with the Chicago Theatre and the Goth Target.",
-    "description": "If Mag Mile is so good, why isn’t there a Mag Mile 2? Well, that’s what State Street is, more or less. After crossing into the Loop from the north, State turns into another, more low-key, entertainment and shopping center. Highlights: the Chicago Theatre (iconic sign, sometimes interesting acts); stores like Uniqlo, Macy’s, Crocs, Zara, and Blick; and the Goth Target, a normal Target whose outside has gothic architectural elements."
-  },
-  {
-    "name": "Gold Coast Shopping",
-    "category": "Activities",
-    "type": "Shopping district",
-    "neighborhood": "Gold Coast",
-    "budget": "Varies",
-    "lat": 41.9003,
-    "lng": -87.6245,
-    "summary": "Mag Mile 3: boutiques, jewelers, and luxury stores at the north end.",
-    "description": "If Mag Mile 2 is so good, why isn’t there a Mag Mile 3? Well, there is, at the north end of Mag Mile, and it is the most expensive part of Chicago. Also known as the Viagra Triangle, it’s not all eye-watering prices, but there are more boutiques, jewelers, and luxury stores than anywhere else. The nickname comes from the prevalence of old men with remarkably expensive sports cars. Highlights: luxury stores (Hermès, Prada, Chanel, Arc’teryx); the original Playboy Mansion; upscale restaurants (Carmine’s, Le Colonial); and the Newberry Library."
-  },
-  {
-    "name": "Fulton Market",
-    "category": "Activities",
-    "type": "Food & bar district",
+    "name": "Kumiko",
+    "category": "Bars",
+    "type": "Cocktail lounge",
     "neighborhood": "West Loop",
-    "budget": "Varies",
-    "lat": 41.8867,
-    "lng": -87.6478,
-    "summary": "a restaurant-lined district that’s great for bar hopping.",
-    "description": "Fulton Market is a food district that is lined with restaurants and bars. The restaurants range in price, but it is a good area for bar hopping. Highlights: Kuma’s Corner (a metal-themed bar/restaurant) and Emporium (a bar that doubles as an arcade)."
+    "budget": "$$$",
+    "cuisine": [
+      "Cocktails",
+      "Japanese"
+    ],
+    "meal": [
+      "Drinks"
+    ],
+    "picks": [
+      "stephanie"
+    ],
+    "lat": 41.88587,
+    "lng": -87.64406,
+    "url": "https://www.barkumiko.com/",
+    "summary": "an upscale Japanese-inspired cocktail lounge, widely called the best bar in Chicago.",
+    "description": "Kumiko is an upscale cocktail lounge that is widely regarded as the best bar in Chicago and one of the best bars in North America. They blend Japanese tradition with Chicago cocktail culture to create incredible drinks."
+  },
+  {
+    "name": "Palm Court",
+    "category": "Food",
+    "type": "Afternoon tea",
+    "neighborhood": "Gold Coast",
+    "budget": "$$$",
+    "cuisine": [
+      "Tea",
+      "Desserts"
+    ],
+    "meal": [
+      "Dressy casual"
+    ],
+    "picks": [
+      "stephanie"
+    ],
+    "lat": 41.90042,
+    "lng": -87.62342,
+    "url": "https://www.thedrakehotel.com/palm-court",
+    "summary": "afternoon tea service in the historic Drake hotel.",
+    "description": "Palm Court is a tea service venue located in the historic Drake hotel. The tea bites and drinks are phenomenal, and the tearoom has a stunning water fountain in the center."
+  },
+  {
+    "name": "Gus’ Sip & Dip",
+    "category": "Bars",
+    "type": "Cocktail bar",
+    "neighborhood": "River North",
+    "budget": "$$",
+    "cuisine": [
+      "Cocktails",
+      "Bar Bites"
+    ],
+    "meal": [
+      "Drinks"
+    ],
+    "picks": [],
+    "lat": 41.88987,
+    "lng": -87.63003,
+    "url": "https://gussipanddip.com/",
+    "summary": "a cozy, walk-in-only cocktail bar with a nostalgic ’50s vibe.",
+    "description": "Gus’ is a nostalgic, walk-in-only bar with a robust cocktail menu and small bites. The bar has a ’50s vibe, and it is very cozy."
+  },
+  {
+    "name": "Kitty’s Cosmopolitan Club",
+    "category": "Bars",
+    "type": "Speakeasy",
+    "neighborhood": "River North",
+    "budget": "$$$",
+    "cuisine": [
+      "Cocktails"
+    ],
+    "meal": [
+      "Drinks"
+    ],
+    "picks": [
+      "stephanie",
+      "edwin"
+    ],
+    "lat": 41.88987,
+    "lng": -87.62973,
+    "url": "https://kittyscosmopolitanclub.com/",
+    "summary": "an art-deco speakeasy below Crying Tiger with table-side martini service.",
+    "description": "Kitty’s is a beautiful art-deco style speakeasy nestled below Crying Tiger. Kitty’s specializes in refined cocktails, with a table-side trolley for ice-cold martini service and a Japanese old-fashioned presentation. Cocktails occasionally come with complimentary bites to accompany them."
   }
 ]

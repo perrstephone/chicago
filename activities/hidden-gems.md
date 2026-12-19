@@ -4,14 +4,6 @@ description: This page is reserved for the more local things to do in Chicago.
 
 # 💎 Hidden Gems
 
-## Alchemy Arts
-
-Alchemy Arts is a metaphysical occult store in the Edgewater neighborhood of Chicago. This store sells books and accoutrement for various alternative faiths. This store stocks tarot cards, ritual candles, crystals, and more. The store is guarded by Marie, a black cat.
-
-Location: Edgewater
-
-{% embed url="https://www.instagram.com/alchemyartsoccult/?hl=en" %}
-
 ## The Last Chapter Bookstore
 
 The Last Chapter Bookstore is a romance-only bookstore in Chicago's Roscoe Village neighborhood. In addition to their cozy, welcoming atmosphere, the store regularly hosts book signing/Q\&A events with romance authors. If books aren't your thing, this store also stocks candles and cozy Taylor Swift merch. :star:
