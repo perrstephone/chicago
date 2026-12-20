@@ -13,8 +13,8 @@
       "Coffee & pastry"
     ],
     "picks": [],
-    "lat": 41.8957,
-    "lng": -87.683,
+    "lat": 41.89088,
+    "lng": -87.65835,
     "url": "https://www.movealongcoffee.com/",
     "summary": "a walk-up coffee window with tea, pastries, and a striking skeleton mural.",
     "description": "Move Along is a walk-up, take-away cafe in the West Town area. This cafe serves coffee and teas in addition to select baked goods. The building is decorated with a stunning skeleton mural. This is a great place for getting a coffee while walking a dog."
@@ -42,8 +42,8 @@
       "stephanie",
       "edwin"
     ],
-    "lat": 41.884,
-    "lng": -87.6245,
+    "lat": 41.87874,
+    "lng": -87.63566,
     "url": "https://www.doritedonuts.com/",
     "summary": "excellent local donuts and breakfast sandwiches, plus Dark Matter coffee.",
     "description": "Do-Rite is a local Chicago donut chain. They serve excellent donuts and breakfast sandwiches as well as local coffee from Dark Matter Coffee. Excellent for on-the-go breakfast. I recommend ordering online to save time. It can have a bit of a line at peak times."
@@ -89,8 +89,8 @@
       "edwin"
     ],
     "rewards": "One Off Hospitality",
-    "lat": 41.8942,
-    "lng": -87.6726,
+    "lat": 41.89068,
+    "lng": -87.67183,
     "url": "https://www.publicanqualitybread.com/",
     "summary": "some of the most delicious bread in Chicago. Get the sourdough.",
     "description": "Publican Quality Bread is a local bakery with some of the most delicious breads in Chicago. Their sourdough is one of our absolute favorites."
@@ -114,8 +114,8 @@
       "Quick bite"
     ],
     "picks": [],
-    "lat": 41.8886,
-    "lng": -87.6218,
+    "lat": 41.89025,
+    "lng": -87.62479,
     "url": "https://www.billygoattavern.com/",
     "summary": "the legendary underground “Cheezborger” tavern beneath Michigan Ave.",
     "description": "Billy Goat Tavern is the tavern famous for the “CHEEZBORGER” SNL skit and the Curse of the Billy Goat on the Cubs. This iconic Chicago location literally is underground, as it lives under Michigan Ave. There are multiple locations, but I recommend the original. It’s a great place if you want to enjoy a cheeseburger in a historic restaurant."
@@ -135,8 +135,8 @@
     "picks": [
       "edwin"
     ],
-    "lat": 41.8819,
-    "lng": -87.6418,
+    "lat": 41.88402,
+    "lng": -87.64086,
     "url": "https://frenchmarketchicago.com/",
     "summary": "a year-round indoor market for an indecisive crowd with diverse tastes.",
     "description": "The French Market is a year-round market with several vendors that sell various cuisines. They have Cuban food, boba tea, a bakery, and more. This location is especially good for getting lunch for an indecisive crowd with diverse tastes. It also provides quick access to a few transit hubs (Ogilvie train station, for example). Note that the French Market is typically only open for lunch."
@@ -227,8 +227,8 @@
       "stephanie",
       "edwin"
     ],
-    "lat": 41.8815,
-    "lng": -87.6474,
+    "lat": 41.88528,
+    "lng": -87.66058,
     "url": "https://www.smythandtheloyalist.com/the-loyalist/",
     "summary": "a small underground French spot famous for its burger.",
     "description": "The Loyalist is a small, underground French restaurant in West Loop. Their burger is what they’re known for, but everything on the menu is fantastic."
@@ -271,8 +271,8 @@
     "picks": [
       "edwin"
     ],
-    "lat": 41.8895,
-    "lng": -87.6331,
+    "lat": 41.88928,
+    "lng": -87.63511,
     "url": "https://www.giltbarchicago.com/",
     "summary": "candlelit cocktails, with a $5 happy hour from 4:00 to 5:30pm.",
     "description": "Gilt is an upscale speakeasy-style bar that serves high-end cocktails and food. Gilt is generally only open for dinner. A highlight about Gilt is their happy hour: from 4:00pm to 5:30pm, Gilt serves $5 highballs, old-fashioneds, mussels, and more. Additionally, there is a second true speakeasy in the basement called The Library. I would recommend business casual/cocktail attire for both. Go during happy hour for the best deal! If you go after happy hour, entrees run $30 each and cocktails are $15 each."
@@ -281,7 +281,7 @@
     "name": "Boeufhaus",
     "category": "Food",
     "type": "Steakhouse",
-    "neighborhood": "Wicker Park",
+    "neighborhood": "West Town",
     "budget": "$$$$",
     "cuisine": [
       "Steakhouse"
@@ -292,8 +292,8 @@
     "picks": [
       "stephanie"
     ],
-    "lat": 41.9023,
-    "lng": -87.6796,
+    "lat": 41.89984,
+    "lng": -87.68733,
     "url": "https://www.boeufhaus.com/",
     "summary": "a butcher and steakhouse on Western with divine cocktails.",
     "description": "Boeufhaus is a beautiful butcher and steakhouse on Western. Their steak is one of the best we have ever had in a restaurant. Their cocktails are also divine."
@@ -981,11 +981,25 @@
     "picks": [
       "stephanie"
     ],
-    "lat": 41.9464,
-    "lng": -87.6828,
+    "lat": 41.94305,
+    "lng": -87.67906,
     "url": "https://thelastchapterbookshop.com/",
     "summary": "a cozy, romance-only bookstore with author events.",
     "description": "The Last Chapter Bookstore is a romance-only bookstore in Chicago’s Roscoe Village neighborhood. In addition to their cozy, welcoming atmosphere, the store regularly hosts book signing/Q&A events with romance authors. If books aren’t your thing, this store also stocks candles and cozy Taylor Swift merch."
+  },
+  {
+    "name": "Partners in Crime",
+    "category": "Activities",
+    "type": "Bookstore",
+    "neighborhood": "North Center",
+    "budget": "Varies",
+    "cuisine": [],
+    "picks": [],
+    "lat": 41.95623,
+    "lng": -87.67996,
+    "url": "https://www.partnersincrimebookshop.com/",
+    "summary": "a mystery and romance bookstore, from true crime to dark romance.",
+    "description": "Partners in Crime is a mystery and romance bookstore. They feature a collection of everything from true crime to traditional mystery to horror to dark romance to YA. They also have a large gift area."
   },
   {
     "name": "Sideshow Gallery",
@@ -995,8 +1009,8 @@
     "budget": "Varies",
     "cuisine": [],
     "picks": [],
-    "lat": 41.9079,
-    "lng": -87.6803,
+    "lat": 41.92232,
+    "lng": -87.68729,
     "url": "https://www.sideshowgallerychicago.com/",
     "summary": "skulls, spells, and other eccentricities.",
     "description": "An oddities store selling skulls, spells, erotica, and more eccentricities. They also offer spellcasting classes."
@@ -1400,8 +1414,8 @@
     "meal": [
       "Dressy casual"
     ],
-    "lat": 41.8818,
-    "lng": -87.655,
+    "lat": 41.88374,
+    "lng": -87.64918,
     "url": "https://www.trivolitavern.com/",
     "summary": "a classy 1950s tavern down a cobblestone alley, perfect for winter date night.",
     "description": "A classy 1950s-style tavern with elevated, classic, hearty food. Trivoli is located at the end of a cobblestone alleyway in the West Loop neighborhood. The vibe is perfect for a cozy winter date night."
